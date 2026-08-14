@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selma — Front-end Developer | Portfolio</title>
+<meta name="description" content="پرتفولیوی سلما؛ Front-end Developer با تمرکز بر طراحی رابط کاربری مدرن، تجربه کاربری و ساخت وب‌سایت‌های تعاملی.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><div class="loader-mark">S<span>.</span></div><div class="loader-line"><i></i></div></div>
+<div class="noise"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="ambient ambient-c"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<svg class="icon-sprite" aria-hidden="true">
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 2.9 6.1L21.5 9l-4.7 4.7 1.1 6.6L12 17.2 6.1 20.3l1.1-6.6L2.5 9l6.6-.9L12 2Z" fill="currentColor"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 15.3A8.5 8.5 0 0 1 8.7 3.5 8.5 8.5 0 1 0 20.5 15.3Z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h11M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="m8 9-3 3 3 3M16 9l3 3-3 3M14 5l-4 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 0-4H12a2 2 0 0 1 0-4h4a5 5 0 0 0 0-10h-4Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7.5" cy="10" r="1" fill="currentColor"/><circle cx="9.5" cy="6.5" r="1" fill="currentColor"/><circle cx="14" cy="6" r="1" fill="currentColor"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-graduation" viewBox="0 0 24 24"><path d="m3 9 9-5 9 5-9 5-9-5Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 11v5c3 2 7 2 10 0v-5M21 9v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 20h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 8.7c0 5-8.8 10.3-8.8 10.3S3.2 13.7 3.2 8.7A4.7 4.7 0 0 1 12 6a4.7 4.7 0 0 1 8.8 2.7Z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 0 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.4-1.1.7-1.3-2.2-.3-4.5-1.1-4.5-4.8 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5.1 0c2-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.7-2.3 4.5-4.5 4.8.4.3.7 1 .7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z" fill="currentColor"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+<symbol id="i-telegram" viewBox="0 0 24 24"><path d="m21 4-3 17-6-6-4 3 1-6-7-3 19-5Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m9 15 7-8" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-9 9M19 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo magnetic"><span class="logo-icon"><svg><use href="#i-star"/></svg></span><span>Selma<span class="accent">.</span></span></a>
+    <nav class="nav-menu">
+      <a href="#home" class="nav-link active">خانه</a><a href="#about" class="nav-link">درباره من</a><a href="#skills" class="nav-link">مهارت‌ها</a><a href="#projects" class="nav-link">پروژه‌ها</a><a href="#contact" class="nav-link">ارتباط</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-btn magnetic" id="themeBtn" aria-label="تغییر حالت رنگ"><svg id="themeIcon"><use href="#i-moon"/></svg></button>
+      <a href="#contact" class="nav-contact magnetic">شروع یک پروژه <svg><use href="#i-arrow"/></svg></a>
+      <button class="menu-btn magnetic" id="menuBtn" aria-label="باز کردن منو"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-backdrop" id="mobileBackdrop"></div>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu-head"><span>Navigation<span class="accent">.</span></span><button id="mobileClose" aria-label="بستن منو"><svg><use href="#i-close"/></svg></button></div>
+  <div class="mobile-links">
+    <a href="#home"><b>01</b><span class="menu-icon"><svg><use href="#i-star"/></svg></span><span>خانه</span><i>↗</i></a><a href="#about"><b>02</b><span class="menu-icon"><svg><use href="#i-user"/></svg></span><span>درباره من</span><i>↗</i></a><a href="#skills"><b>03</b><span class="menu-icon"><svg><use href="#i-code"/></svg></span><span>مهارت‌ها</span><i>↗</i></a><a href="#projects"><b>04</b><span class="menu-icon"><svg><use href="#i-laptop"/></svg></span><span>پروژه‌ها</span><i>↗</i></a><a href="#contact"><b>05</b><span class="menu-icon"><svg><use href="#i-heart"/></svg></span><span>ارتباط</span><i>↗</i></a>
+  </div>
+  <div class="mobile-menu-foot"><span>FRONT-END DEVELOPER</span><span>SELMA © 2026</span></div>
+</div>
+
+<main>
+<section class="hero section" id="home">
+  <div class="hero-grid">
+    <div class="hero-content reveal">
+      <div class="eyebrow"><span class="status-dot"></span><span>Available for new projects</span><em>01 / 05</em></div>
+      <div class="role-line"><span>FRONT-END</span><span>DEVELOPER</span></div>
+      <h1 class="hero-title"><span class="title-line">سلام، من</span><span class="title-name"><span class="name-mask">سلما</span><i>هستم</i></span></h1>
+      <p class="hero-copy">من رابط‌های کاربری مدرن و تجربه‌های وب تعاملی می‌سازم؛ جایی که <strong>طراحی، کدنویسی و جزئیات</strong> کنار هم قرار می‌گیرند تا یک سایت فقط دیده نشود، بلکه در ذهن بماند.</p>
+      <div class="hero-buttons"><a href="#projects" class="btn btn-primary magnetic">مشاهده پروژه‌ها <svg><use href="#i-arrow"/></svg></a><a href="#about" class="btn btn-ghost magnetic">داستان من <span>↓</span></a></div>
+      <div class="hero-socials"><a href="https://github.com/SelmaStudio" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg><use href="#i-github"/></svg></a><a href="https://www.instagram.com/gxriue" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a><a href="https://t.me/gxriue" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg><use href="#i-telegram"/></svg></a></div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="visual-grid"></div><div class="orb orb-1"></div><div class="orb orb-2"></div>
+      <canvas class="hero-orb" id="heroOrb" aria-hidden="true"></canvas>
+      <div class="profile-scene tilt-card" id="tiltCard">
+        <div class="profile-glow"></div>
+        <div class="profile-ring"><div class="profile-image"><img src="images/profile.jpg" alt="عکس پروفایل سلما"></div></div>
+        <div class="profile-meta"><span>SELMA STUDIO</span><strong>Creative<br><b>Developer</b></strong><small>UI / UX · Front-end · Web</small></div>
+        <div class="profile-code"><span>&lt;div</span> class="future"<span>&gt;</span><br>&nbsp;&nbsp;build<span>()</span> <i>;</i><br><span>&lt;/div&gt;</span></div>
+      </div>
+      <div class="floating-chip chip-a"><span>01</span><b>Creative UI</b><i>✦</i></div><div class="floating-chip chip-b"><span>02</span><b>Clean Code</b><i>⌁</i></div>
+      <div class="scroll-orbit"><span>SCROLL TO EXPLORE</span><b>↓</b></div>
+    </div>
+  </div>
+  <div class="hero-bottom"><span>DESIGN / CODE / EXPERIENCE</span><span>SCROLL ↓</span></div>
+</section>
+
+<section class="section about" id="about">
+  <div class="section-head reveal"><div><span class="kicker">02 — درباره من</span><h2>طراحی‌ای که فقط<br><span>زیبا نیست؛ هدف دارد.</span></h2></div><p>من به ساخت تجربه‌های دیجیتالی علاقه دارم که ظاهر حرفه‌ای را با تعامل روان و کدنویسی تمیز ترکیب می‌کنند.</p></div>
+  <div class="about-layout">
+    <div class="about-story glass-card reveal"><span class="big-number">S</span><div class="title-icon"><svg><use href="#i-code"/></svg></div><h3>از ایده تا رابط نهایی</h3><p>هر پروژه برای من فرصتی است برای تبدیل یک ایده خام به یک تجربه واقعی در مرورگر؛ از ساخت ساختار و طراحی بصری تا انیمیشن‌ها، تعاملات و جزئیات نهایی.</p><p>تمرکزم روی Front-end است و همیشه تلاش می‌کنم نتیجه هم از نظر بصری چشم‌گیر باشد و هم استفاده از آن ساده و طبیعی.</p><a href="#contact" class="text-link">بیایید چیزی بسازیم <svg><use href="#i-arrow"/></svg></a></div>
+    <div class="about-cards reveal"><div class="info-card"><span class="info-icon"><svg><use href="#i-graduation"/></svg></span><div><small>مسیر من</small><strong>شبکه و نرم‌افزار</strong></div><b>01</b></div><div class="info-card"><span class="info-icon"><svg><use href="#i-laptop"/></svg></span><div><small>تمرکز اصلی</small><strong>Front-end Development</strong></div><b>02</b></div><div class="info-card"><span class="info-icon"><svg><use href="#i-palette"/></svg></span><div><small>علاقه‌مندی</small><strong>UI / UX & Motion</strong></div><b>03</b></div><div class="info-card"><span class="info-icon"><svg><use href="#i-github"/></svg></span><div><small>پروژه‌ها</small><strong>GitHub & Web</strong></div><b>04</b></div></div>
+  </div>
+</section>
+
+<section class="marquee-section" aria-hidden="true"><div class="marquee"><div class="marquee-track"><span>FRONT-END DEVELOPER</span><i>✦</i><span>CREATIVE WEB</span><i>✦</i><span>UI / UX</span><i>✦</i><span>INTERACTION</span><i>✦</i></div><div class="marquee-track" aria-hidden="true"><span>FRONT-END DEVELOPER</span><i>✦</i><span>CREATIVE WEB</span><i>✦</i><span>UI / UX</span><i>✦</i><span>INTERACTION</span><i>✦</i></div></div></section>
+
+<section class="section" id="skills">
+  <div class="section-head reveal"><div><span class="kicker">03 — مهارت‌ها</span><h2>ابزارهایی برای<br><span>ساختن ایده‌ها.</span></h2></div><p>تمرکزم روی ابزارهایی است که به من اجازه می‌دهند رابط‌های سریع، ریسپانسیو و جذاب بسازم.</p></div>
+  <div class="skills-grid"><div class="skill-card reveal"><span class="skill-index">01</span><div class="skill-icon">HTML</div><h3>HTML</h3><p>ساختاردهی اصولی و معنایی صفحات وب.</p><div class="skill-line"><i style="width:90%"></i></div><small>90%</small></div><div class="skill-card reveal"><span class="skill-index">02</span><div class="skill-icon">CSS</div><h3>CSS</h3><p>طراحی رابط، Responsive، Motion و Visual Effects.</p><div class="skill-line"><i style="width:85%"></i></div><small>85%</small></div><div class="skill-card reveal"><span class="skill-index">03</span><div class="skill-icon">JS</div><h3>JavaScript</h3><p>تعاملات، منطق رابط و تجربه‌های پویا.</p><div class="skill-line"><i style="width:70%"></i></div><small>70%</small></div><div class="skill-card reveal"><span class="skill-index">04</span><div class="skill-icon"><svg><use href="#i-github"/></svg></div><h3>GitHub</h3><p>مدیریت و انتشار پروژه‌های وب.</p><div class="skill-line"><i style="width:75%"></i></div><small>75%</small></div></div>
+</section>
+
+<section class="section projects" id="projects">
+  <div class="section-head reveal"><div><span class="kicker">04 — Selected Work</span><h2>پروژه‌هایی که<br><span>داستان من را می‌گویند.</span></h2></div><p>هر پروژه یک تجربه متفاوت است؛ از وب‌سایت شخصی تا پروژه‌های کاربردی و درسی.</p></div>
+  <div class="project-filter reveal"><button class="filter-btn active" data-filter="all">همه</button><button class="filter-btn" data-filter="website">وب‌سایت</button><button class="filter-btn" data-filter="gallery">گالری / پروژه</button><button class="filter-btn" data-filter="school">پروژه درسی</button></div>
+  <div class="projects-grid">
+    <article class="project-card reveal" data-category="website"><div class="project-image"><img src="images/resum.jpg" alt="پروژه وب‌سایت شخصی"></div><div class="project-content"><span class="project-number">01</span><h3>وب‌سایت شخصی</h3><p>یک تجربه شخصی مدرن برای معرفی، هویت دیجیتال و نمایش نمونه‌کارها.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://selmastudio.github.io/selma-studio-resume/" data-empty-link><svg><use href="#i-external"/></svg> مشاهده سایت</a><a href="https://github.com/SelmaStudio" data-empty-link><svg><use href="#i-github"/></svg> GitHub</a></div></div></article>
+    <article class="project-card reveal" data-category="gallery"><div class="project-image"><img src="images/bimechi.jpg" alt="سایت بیمه‌چی"></div><div class="project-content"><span class="project-number">02</span><h3>سایت بیمه‌چی</h3><p>طراحی سایت مدرن بیمه‌چی برای استعلام، مقایسه و خرید انواع بیمه.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div><div class="project-links"><a href="https://selmastudio.github.io/bimechi/" data-empty-link><svg><use href="#i-external"/></svg> مشاهده سایت</a><a href="https://github.com/SelmaStudio" data-empty-link><svg><use href="#i-github"/></svg> GitHub</a></div></div></article>
+    <article class="project-card reveal" data-category="school"><div class="project-image"><img src="images/dars.jpg" alt="پروژه درسی"></div><div class="project-content"><span class="project-number">03</span><h3>پروژه درسی</h3><p>یکی از پروژه‌های برنامه‌نویسی و تمرین‌های دوره تحصیلی با تمرکز بر ساخت رابط وب.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://selmastudio.github.io/selgram/" data-empty-link><svg><use href="#i-external"/></svg> مشاهده سایت</a><a href="https://github.com/SelmaStudio" data-empty-link><svg><use href="#i-github"/></svg> GitHub</a></div></div></article>
+  </div>
+</section>
+
+<section class="studio-section section"><div class="studio-card reveal"><div class="studio-lines"></div><div class="studio-copy"><span class="kicker">CREATIVE LAB</span><h2>ایده را بده.<br><span>تجربه را بسازیم.</span></h2><p>این بخش جایگزین گالری است؛ یک فضای تعاملی برای نشان دادن نگاه من به طراحی، حرکت و جزئیات.</p><div class="studio-pills"><span>Motion</span><span>Glass UI</span><span>Responsive</span><span>Micro-interactions</span></div></div><div class="studio-core"><div class="solar-system" aria-hidden="true"><span class="sun"></span><span class="orbit o1"></span><span class="orbit o2"></span><span class="orbit o3"></span><span class="planet p1"></span><span class="planet p2"></span><span class="planet p3"></span></div><div class="core-ring r1"></div><div class="core-ring r2"></div><div class="core-ring r3"></div><div class="core-center">S<span>.</span></div></div></div></section>
+
+<section class="section contact" id="contact"><div class="contact-box reveal"><div class="contact-grid"><div><span class="kicker">05 — ارتباط</span><h2>بیایید یک چیز<br><span>واقعاً متفاوت بسازیم.</span></h2><p>اگر ایده‌ای برای یک وب‌سایت، صفحه شخصی یا پروژه خلاقانه داری، خوشحال می‌شوم درباره‌اش صحبت کنیم.</p><div class="contact-buttons"><a href="https://github.com/SelmaStudio" class="btn btn-primary magnetic" data-empty-link><svg><use href="#i-github"/></svg> GitHub</a><a href="https://www.instagram.com/gxriue" class="btn btn-ghost magnetic" target="_blank" rel="noopener noreferrer"><svg><use href="#i-instagram"/></svg> Instagram</a></div></div><div class="contact-mark"><div class="mark-orbit"></div><strong>S<span>.</span></strong><small>LET'S CREATE</small></div></div></div></section>
+</main>
+
+<footer><div class="footer-container"><div class="footer-logo">Selma<span>.</span></div><p>طراحی شده با کد، جزئیات و کمی خلاقیت.</p><div class="footer-socials"><a href="https://github.com/SelmaStudio" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg><use href="#i-github"/></svg></a><a href="https://www.instagram.com/gxriue" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a><a href="https://t.me/gxriue" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg><use href="#i-telegram"/></svg></a></div></div><div class="copyright">© 2026 Selma Portfolio — تمام حقوق محفوظ است.</div></footer>
+<button class="back-top" id="backTop" aria-label="بازگشت به بالا"><svg><use href="#i-arrow-up"/></svg></button>
+<script src="script.js"></script>
+</body></html>
